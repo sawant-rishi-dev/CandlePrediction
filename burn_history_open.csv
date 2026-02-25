@@ -1,0 +1,4 @@
+time_min,time_hr,mass_remaining_g,remaining_pct,remaining_length_cm,burn_rate_g_hr,flame_height_cm,flame_temp_C,thermal_power_W,O2_pct,co2_cumulative_g,h2o_cumulative_g,is_burning
+0.0,0.0,1.49,62.3,9.34,5.401,1.65,1400.0,58.66,21.0,2.81,1.19,True
+10.0,0.17,0.59,24.5,3.68,5.401,1.65,1400.0,58.66,21.0,5.61,2.39,True
+20.0,0.33,0.0,0.0,0.0,5.401,1.65,1400.0,58.66,21.0,7.44,3.17,False
